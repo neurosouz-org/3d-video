@@ -34,7 +34,7 @@ x-nsz-short: "Проверка ролика"
 
 ![Принтер с чеком из истории про пекаря](assets/video-3d/receipt.png)
 
-Если движение вызывает вопрос, вернись к [ключевым кадрам в Blender](video-3d-blender.md) или [командам Kimodo](video-3d-motion.md). Если звук разошёлся с изображением, проверь [сборку MP4](video-3d-export.md). [Верни наблюдение автору](https://github.com/neurosouz-org/library/blob/main/map/repeat.md) с номером первого спорного кадра.
+Если движение вызывает вопрос, вернись к [ключевым кадрам в Blender](video-3d-blender.md) или [командам Kimodo](video-3d-motion.md). Если звук разошёлся с изображением, проверь [сборку MP4](video-3d-export.md). [Верни наблюдение автору](https://github.com/neurosouz/library/blob/main/map/repeat.md) с номером первого спорного кадра.
 
 [Все задачи по 3D-видео](video-3d.md) · [Дальше · Площадки и памятка](video-3d-audience.md) · [Источники](video-3d-sources.md)
 
