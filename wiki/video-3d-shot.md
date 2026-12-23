@@ -24,7 +24,7 @@ x-nsz-short: "Камера и мимика"
 
 ## Лицо начинается с силуэта
 
-В [демонстрации @azakhary](https://x.com/azakhary/status/2133222828396724334) показан [редактор Humanoit](https://github.com/azakhary/humanoit/blob/main/docs/editor.md). В нём можно рассмотреть анатомию, волосы и одежду. Для лица и рук в Before Handoff использовали [Human Base Meshes от Blender Studio](https://download.blender.org/demo/asset-bundles/human-base-meshes/).
+В [демонстрации @azakhary](https://x.com/azakhary/status/2133222828396724334) показан [редактор Humanoit](https://github.com/azakhary/humanoit/blob/main/docs/editor.md). В нём можно рассмотреть анатомию, волосы и одежду. Для лица и рук в практикуме использовали [Human Base Meshes от Blender Studio](https://download.blender.org/demo/asset-bundles/human-base-meshes/).
 
 | Объём | Цвет | Профиль |
 | --- | --- | --- |
@@ -46,4 +46,4 @@ x-nsz-short: "Камера и мимика"
 
 [Все задачи по 3D-видео](video-3d.md) · [Дальше · Движение в Kimodo](video-3d-motion.md) · [Источники](video-3d-sources.md)
 
-_По практикуму Before Handoff «3D-видео с ИИ. От идеи до первого монтажа», издание 2, с. 10–12. Адаптация Нейросоюза._
+_По практикуму «3D-видео с ИИ. От идеи до первого монтажа», издание 2, с. 10–12. Адаптация Нейросоюза._

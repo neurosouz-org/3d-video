@@ -1,7 +1,7 @@
 ---
 type: "Practice"
 title: "Как превратить описание жеста в движение для Blender"
-description: "Опыт Before Handoff на Apple Silicon, команды Kimodo и проверка взмаха левой руки."
+description: "Запуск Kimodo на Apple Silicon и проверка взмаха левой руки."
 x-nsz-parent: "video-3d"
 x-nsz-short: "Движение в Kimodo"
 ---
@@ -12,7 +12,7 @@ x-nsz-short: "Движение в Kimodo"
 
 ## Как это было у автора
 
-Before Handoff использовал MacBook Pro с M1 Pro и 16 ГБ памяти. Основа примера — [пост @stefan_3d_ai](https://x.com/stefan_3d_ai/status/2134698401338098055), [адаптер Ubaada](https://github.com/ubaada/kimodo-qwen-adapter) и [порт Kimodo для Mac на MLX](https://github.com/ch1ppyone/kimodo-mlx).
+Для этого упражнения автор использовал MacBook Pro с чипом M1 Pro и 16 ГБ памяти. Основа примера — [пост @stefan_3d_ai](https://x.com/stefan_3d_ai/status/2134698401338098055), [адаптер Ubaada](https://github.com/ubaada/kimodo-qwen-adapter) и [порт Kimodo для Mac на MLX](https://github.com/ch1ppyone/kimodo-mlx).
 
 > A person stands still, raises their left hand above shoulder height and waves hello, then lowers it. The right arm stays down.
 
@@ -62,4 +62,4 @@ kimodo-mlx blender wave.npz --output wave.bvh
 
 [Все задачи по 3D-видео](video-3d.md) · [Дальше · Хват и одежда](video-3d-grip.md) · [Источники](video-3d-sources.md)
 
-_По практикуму Before Handoff «3D-видео с ИИ. От идеи до первого монтажа», издание 2, с. 13–14. Адаптация Нейросоюза._
+_По практикуму «3D-видео с ИИ. От идеи до первого монтажа», издание 2, с. 13–14. Адаптация Нейросоюза._
